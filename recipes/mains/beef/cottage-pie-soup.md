@@ -1,12 +1,12 @@
-# Shepherd's Pie Soup
+# Cottage Pie Soup
 
-> Everything you love about shepherd's pie in a warming bowl of soup — ground beef, peas and carrots, and pillowy potato gnocchi standing in for the mashed potato topping, all in one pot.
+> Everything you love about cottage pie in a warming bowl of soup — ground beef, peas and carrots, and pillowy potato gnocchi standing in for the mashed potato topping, all in one pot.
 
 ## Details
 
 | | |
 |-----|-----|
-| **Source** | Hannaford Fresh, December 2026, p. 26 |
+| **Source** | Hannaford Fresh, December 2026, p. 26 (published as "Shepherd's Pie Soup") |
 | **Cuisine** | American / British-inspired |
 | **Servings** | 4 |
 | **Prep Time** | 3 minutes |
@@ -58,4 +58,4 @@
 - **Nutrition (per serving, from source):** 511 cal • 15 g fat (5 g sat fat) • 72 mg cholesterol • 1122 mg sodium • 61 g carbs • 6 g fiber • 7 g sugar • 33 g protein.
 
 ---
-**Tags:** `#american` `#beef` `#groundbeef` `#soup` `#gnocchi` `#shepherdspie` `#onepot` `#weeknight`
+**Tags:** `#american` `#beef` `#groundbeef` `#soup` `#gnocchi` `#cottagepie` `#onepot` `#weeknight`
