@@ -67,6 +67,7 @@ the ones below are the ones I've actually made and would make again.
 - [Korean Beef Noodles](recipes/mains/beef/korean-beef-noodles.md)
 - [One Pan Goulash](recipes/mains/beef/one-pan-goulash.md)
 - [One-Pot Cheesy Beef Pasta](recipes/mains/beef/one-pot-cheesy-beef-pasta.md)
+- [Shepherd's Pie Soup](recipes/mains/beef/shepherds-pie-soup.md)
 - [Slow Cooker Beef & Mushroom Gnocchi](recipes/mains/beef/slow-cooker-beef-mushroom-gnocchi.md)
 - [Slow Cooker Braised Beef](recipes/mains/beef/slow-cooker-braised-beef.md)
 - [Slow Cooker Mongolian Beef](recipes/mains/beef/slow-cooker-mongolian-beef.md)
