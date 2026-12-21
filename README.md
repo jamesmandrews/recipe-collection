@@ -47,6 +47,7 @@ the ones below are the ones I've actually made and would make again.
 - [Fudgy Brownies](recipes/desserts/fudgy-brownies.md)
 - [Upside-Down Cake with Caramelized Apple Slices](recipes/desserts/upside-down-cake-with-caramelized-apple-slices.md)
 - [Vanilla Ice Cream](recipes/desserts/vanilla-ice-cream.md)
+- [Yellow Travel Biscuits](recipes/desserts/yellow-travel-biscuits.md)
 
 ### Mains
 
